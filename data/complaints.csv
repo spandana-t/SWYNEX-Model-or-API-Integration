@@ -1,0 +1,7 @@
+complaint_id,student_name,title,description,category,location
+CMP-001,Aarav Sharma,Classroom Fan Problem,The fans in our classroom are not working.,Classroom,Room 101
+CMP-002,Priya Patel,Ceiling Fan Issue,The ceiling fans have stopped functioning.,Classroom,Room 102
+CMP-003,Rohan Verma,Canteen Food Problem,The food served in the college canteen is not fresh.,Canteen,Main Canteen
+CMP-004,Sneha Reddy,Poor Food Quality,The canteen food quality is very bad.,Canteen,Main Canteen
+CMP-005,Karan Mehta,Water Supply Problem,There is no proper drinking water supply in college.,Water Supply,Block B Ground Floor
+CMP-006,spandana,Classroom AC problem,The air conditioner in our classroom is not cooling properly,Classroom,Room 201
